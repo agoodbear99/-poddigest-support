@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PodDigest 支援 Support</title>
+<style>
+  :root {
+    --bg: #0f1117;
+    --card: #171a23;
+    --accent: #7c8cff;
+    --text: #e8e9ee;
+    --muted: #9a9ea8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    background: linear-gradient(180deg, #12141c 0%, #0b0c11 100%);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  .logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #7c8cff, #a78bfa);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-size: 28px;
+    margin: 0 0 6px;
+  }
+  .sub {
+    color: var(--muted);
+    margin-bottom: 40px;
+    font-size: 15px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 20px;
+  }
+  .card h2 {
+    font-size: 17px;
+    margin: 0 0 10px;
+    color: var(--text);
+  }
+  .card p, .card li {
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .card ul {
+    margin: 8px 0 0;
+    padding-left: 20px;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+  .contact-btn {
+    display: inline-block;
+    margin-top: 8px;
+    background: var(--accent);
+    color: #0f1117;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 48px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">🎙️</div>
+    <h1>PodDigest 支援中心</h1>
+    <div class="sub">用 AI 幫你快速掌握 Podcast 節目重點</div>
+
+    <div class="card">
+      <h2>聯絡我們</h2>
+      <p>使用上遇到任何問題、有功能建議，或想回報 Bug，歡迎透過 Email 與我們聯絡：</p>
+      <a class="contact-btn" href="mailto:fantshiou@icloud.com">fantshiou@icloud.com</a>
+    </div>
+
+    <div class="card">
+      <h2>常見問題</h2>
+      <p><strong>免費版每天可以摘要幾次？</strong><br>免費版每日提供 5 次摘要額度，隔日重置。升級 Pro 版可解鎖無限次數使用。</p>
+      <p style="margin-top:16px"><strong>支援哪些節目來源？</strong><br>可透過搜尋節目名稱、貼上 Apple Podcasts 或 RSS 連結，或直接上傳音檔（MP3/M4A）三種方式取得摘要。</p>
+      <p style="margin-top:16px"><strong>如何取消訂閱？</strong><br>訂閱透過 App Store 處理，請至 iPhone「設定」→ 點擊你的 Apple ID → 「訂閱」中管理或取消。</p>
+      <p style="margin-top:16px"><strong>摘要支援哪些語言？</strong><br>目前支援繁體中文與英文兩種摘要語言，可於摘要結果頁面切換。</p>
+    </div>
+
+    <div class="card">
+      <h2>隱私權政策</h2>
+      <p>我們重視你的隱私。PodDigest 僅處理你主動提供的 Podcast 內容以生成摘要，不會未經授權蒐集或分享個人資料。</p>
+    </div>
+
+    <footer>© 2026 PodDigest · Made by Yuhsiu Chien</footer>
+  </div>
+</body>
+</html>
