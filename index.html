@@ -86,34 +86,109 @@
     font-size: 13px;
     text-align: center;
   }
+  .card h3 {
+    font-size: 15px;
+    margin: 22px 0 6px;
+    color: var(--text);
+  }
+  .card strong { color: var(--text); }
+  .lang-links { margin-top: 4px; font-size: 14px; }
 </style>
 </head>
 <body>
   <div class="wrap">
     <div class="logo">🎙️</div>
     <h1>PodDigest 支援中心</h1>
-    <div class="sub">用 AI 幫你快速掌握 Podcast 節目重點</div>
+    <div class="sub">用 Podcast 學實用英文：AI 整理重點、挑出單字、陪你複習跟讀</div>
 
     <div class="card">
-      <h2>聯絡我們</h2>
+      <h2>聯絡我們 Contact</h2>
       <p>使用上遇到任何問題、有功能建議，或想回報 Bug，歡迎透過 Email 與我們聯絡：</p>
       <a class="contact-btn" href="mailto:fantshiou@icloud.com">fantshiou@icloud.com</a>
+      <p style="margin-top:12px">Instagram／Threads：@goodbearstudio</p>
     </div>
 
     <div class="card">
       <h2>常見問題</h2>
-      <p><strong>免費版每天可以摘要幾次？</strong><br>免費版每日提供 5 次摘要額度，隔日重置。升級 Pro 版可解鎖無限次數使用。</p>
-      <p style="margin-top:16px"><strong>支援哪些節目來源？</strong><br>可透過搜尋節目名稱、貼上 Apple Podcasts 或 RSS 連結，或直接上傳音檔（MP3/M4A）三種方式取得摘要。</p>
-      <p style="margin-top:16px"><strong>如何取消訂閱？</strong><br>訂閱透過 App Store 處理，請至 iPhone「設定」→ 點擊你的 Apple ID → 「訂閱」中管理或取消。</p>
-      <p style="margin-top:16px"><strong>摘要支援哪些語言？</strong><br>目前支援繁體中文與英文兩種摘要語言，可於摘要結果頁面切換。</p>
+      <p><strong>免費版可以用多少？</strong><br>免費版每天有摘要與複習次數限制，單字庫也有收藏上限，App 內會顯示今天還剩幾次。升級 PodDigest Pro 即可不限次數使用。</p>
+      <p style="margin-top:16px"><strong>支援哪些節目來源？</strong><br>可以搜尋節目名稱，或貼上 Apple Podcasts 連結、RSS 網址，選一集就能產生摘要。</p>
+      <p style="margin-top:16px"><strong>摘要支援哪些語言？</strong><br>支援繁體中文與英文，預設跟隨 App 語言，也可以在摘要結果頁直接切換，或在設定頁指定。</p>
+      <p style="margin-top:16px"><strong>單字庫和複習進度會同步到其他裝置嗎？</strong><br>不會。單字庫、複習進度、歷史與收藏都只存在你的手機上；刪除 App 或換手機後無法還原。</p>
+      <p style="margin-top:16px"><strong>跟讀時的錄音會上傳嗎？</strong><br>不會。錄音只暫存在手機上，讓你重播對照。</p>
+      <p style="margin-top:16px"><strong>如何取消訂閱？</strong><br>訂閱透過 App Store 處理，請至 iPhone「設定」→ 點擊你的名字 →「訂閱項目」中管理或取消。</p>
+      <p style="margin-top:16px"><strong>換手機後怎麼恢復 Pro？</strong><br>使用同一個 Apple 帳號登入 App Store，在 App 的訂閱選單或設定頁點「恢復購買」。</p>
     </div>
 
-    <div class="card">
-      <h2>隱私權政策</h2>
-      <p>我們重視你的隱私。PodDigest 僅處理你主動提供的 Podcast 內容以生成摘要，不會未經授權蒐集或分享個人資料。</p>
+    <div class="card" id="privacy">
+      <h2>PodDigest 隱私權政策</h2>
+<p>最後更新：2026 年 12 月（適用 PodDigest 1.0.3 起）</p>
+<p>PodDigest 由 Goodbear Studio 開發。我們盡量只處理提供功能所必需的資料，而且大部分資料只存在你的手機上。</p>
+<h3>不需要帳號</h3>
+<p>使用 PodDigest 不需要註冊或登入。我們不收集你的姓名、Email、電話或任何帳號密碼。</p>
+<h3>我們處理哪些資料、為什麼</h3>
+<p><strong>Podcast 連結與節目內容</strong><br>你搜尋節目或貼上 Apple Podcasts 連結、RSS 網址時，我們的伺服器會讀取該節目公開的 RSS 資料，列出集數。你要求摘要時，該集公開的節目說明會傳送到 Anthropic 的 Claude API，用來產生摘要、短文和單字。請參考 <a target="_blank" rel="noopener" href="https://www.anthropic.com/privacy">Anthropic 隱私權政策</a>。</p>
+<p><strong>免費次數的計算</strong><br>為了計算免費版每天的摘要次數，我們的伺服器會記錄一組匿名的 App 使用者識別碼（由 RevenueCat 產生，不含個人資料；無法取得時改用連線 IP 位址）和當天已使用的次數。這筆紀錄只保留到當天結束。</p>
+<p><strong>訂閱與購買</strong><br>訂閱 PodDigest Pro 透過 Apple App Store 付款，我們不會取得你的付款資訊。我們使用 RevenueCat 管理訂閱狀態，RevenueCat 會以上述匿名識別碼記錄你的購買紀錄。請參考 <a target="_blank" rel="noopener" href="https://www.revenuecat.com/privacy">RevenueCat 隱私權政策</a>。</p>
+<p><strong>麥克風與語音辨識（跟讀練習）</strong><br>只有在你按住「跟讀」按鈕時，App 才會使用麥克風。你的語音會交給 iPhone 內建的語音辨識，確認你有沒有唸到單字；在支援的裝置上辨識只在手機上進行，否則依 Apple 的政策由 Apple 處理。你的錄音只暫存在手機上，供你重播對照，<strong>不會上傳到我們的伺服器</strong>。</p>
+<p><strong>朗讀</strong><br>單字、片語和例句的朗讀使用 iPhone 內建的語音功能，在手機上完成。</p>
+<p><strong>只存在你手機上的資料</strong><br>單字庫、複習進度與排程、摘要歷史、收藏、語言與提醒設定，都只存在你的手機上，不會傳到我們的伺服器。刪除 App 時這些資料會一起刪除。</p>
+<p><strong>複習提醒</strong><br>每日複習提醒是在你手機上排程的本機通知，我們不會收集推播識別碼。</p>
+<h3>我們不做的事</h3>
+<ul>
+<li>不使用廣告或追蹤分析工具。</li>
+<li>不販售或分享你的資料給廣告商。</li>
+<li>不建立與你個人身分連結的使用者檔案。</li>
+</ul>
+<h3>第三方服務</h3>
+<ul>
+<li>Anthropic（Claude API）：產生摘要、短文與單字。</li>
+<li>RevenueCat：管理訂閱狀態。</li>
+<li>Apple：App Store 付款、語音辨識與朗讀。</li>
+<li>Google Cloud：PodDigest 伺服器的主機服務。</li>
+</ul>
+<h3>不再提供的功能</h3>
+<p>自 1.0.3 起，PodDigest 不再提供「訂閱節目新集數通知」功能。舊版為此保存在伺服器上的節目網址與推播識別碼，將在功能停用後刪除。</p>
+<h3>聯絡我們</h3>
+<p>對本政策有任何問題，歡迎聯絡：<a href="mailto:fantshiou@icloud.com">fantshiou@icloud.com</a>
+Instagram／Threads：@goodbearstudio</p>
+      <p class="lang-links"><a href="#privacy-en">English version ↓</a></p>
     </div>
 
-    <footer>© 2026 PodDigest · Made by Yuhsiu Chien</footer>
+    <div class="card" id="privacy-en">
+      <h2>PodDigest Privacy Policy</h2>
+<p>Last updated: December 2026 (applies to PodDigest 1.0.3 and later)</p>
+<p>PodDigest is made by Goodbear Studio. We only process the data needed to provide the app's features, and most of it stays on your phone.</p>
+<h3>No account needed</h3>
+<p>You don't need to sign up or sign in. We don't collect your name, email, phone number, or any passwords.</p>
+<h3>What we process and why</h3>
+<p><strong>Podcast links and episode content</strong><br>When you search for a show or paste an Apple Podcasts link or RSS URL, our server reads the show's public RSS feed to list its episodes. When you request a summary, the episode's public show notes are sent to Anthropic's Claude API to generate the summary, essay and vocabulary. See <a target="_blank" rel="noopener" href="https://www.anthropic.com/privacy">Anthropic's privacy policy</a>.</p>
+<p><strong>Counting free summaries</strong><br>To count the free plan's daily summaries, our server records an anonymous app user ID (created by RevenueCat and containing no personal information; your connection's IP address is used if the ID isn't available) and how many summaries were used that day. The record is kept only until the end of that day.</p>
+<p><strong>Subscriptions and purchases</strong><br>PodDigest Pro is paid for through the Apple App Store; we never receive your payment details. We use RevenueCat to manage subscription status, and RevenueCat records your purchases under the anonymous ID above. See <a target="_blank" rel="noopener" href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+<p><strong>Microphone and speech recognition (shadowing)</strong><br>The app uses the microphone only while you hold the shadowing button. Your speech goes to the iPhone's built-in speech recognition to check whether you said the word; on supported devices this happens on the phone, otherwise Apple processes it under Apple's policies. Your recording is kept only on your phone so you can play it back, and is <strong>never uploaded to our server</strong>.</p>
+<p><strong>Read-aloud</strong><br>Words, phrases and examples are read aloud by the iPhone's built-in voices, on the phone.</p>
+<p><strong>Data that stays on your phone</strong><br>Your word library, review progress and schedule, summary history, favorites, and language and reminder settings are stored only on your phone and are never sent to our server. Deleting the app deletes them.</p>
+<p><strong>Review reminders</strong><br>Daily review reminders are local notifications scheduled on your phone. We don't collect push notification tokens.</p>
+<h3>What we don't do</h3>
+<ul>
+<li>No ads or tracking analytics.</li>
+<li>We don't sell or share your data with advertisers.</li>
+<li>We don't build a profile linked to your identity.</li>
+</ul>
+<h3>Third-party services</h3>
+<ul>
+<li>Anthropic (Claude API): generates summaries, essays and vocabulary.</li>
+<li>RevenueCat: manages subscription status.</li>
+<li>Apple: App Store payments, speech recognition and read-aloud.</li>
+<li>Google Cloud: hosts the PodDigest server.</li>
+</ul>
+<h3>Discontinued feature</h3>
+<p>Starting with 1.0.3, PodDigest no longer offers new-episode notifications for shows. Feed URLs and push tokens that older versions stored on our server for this feature will be deleted after it is switched off.</p>
+<h3>Contact</h3>
+<p>Questions about this policy: <a href="mailto:fantshiou@icloud.com">fantshiou@icloud.com</a>
+Instagram / Threads: @goodbearstudio</p>
+    </div>
+
+    <footer>© 2026 Goodbear Studio · Made by Yuhsiu Chien</footer>
   </div>
 </body>
 </html>
